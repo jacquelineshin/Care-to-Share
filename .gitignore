@@ -17,6 +17,34 @@ db_backup.sqlite3
 # PyCharm
 .idea/
 
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local database
+db.sqlite3
+db.sqlite3-*
+
+# IDE and operating system
+.idea/
+.DS_Store
+
+# Local AI model weights
+*.gguf
+*.safetensors
+*.bin
+
+
 # macOS
 .DS_Store
 
